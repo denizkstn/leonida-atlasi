@@ -1,0 +1,390 @@
+{
+  "regions": [
+    {
+      "id": "vice",
+      "name": "Vice City",
+      "x": "67",
+      "y": "52",
+      "image": "Vice_City_27",
+      "grid": "G7",
+      "description": "Şehir merkezinden doğuya uzanan köprüleri takip ederek kıyıya ulaş."
+    },
+    {
+      "id": "beach",
+      "name": "Vice Beach",
+      "x": "85",
+      "y": "49",
+      "image": "Vice_City_05",
+      "grid": "G9",
+      "description": "Sahil otellerini ve Washington Island çevresindeki iskeleleri incele."
+    },
+    {
+      "id": "keys",
+      "name": "Leonida Keys",
+      "x": "57",
+      "y": "83",
+      "image": "Leonida_Keys_01",
+      "grid": "K6",
+      "description": "Güneydeki adaları birbirine bağlayan köprülerden geçerek Key Lento çevresini keşfet."
+    },
+    {
+      "id": "grass",
+      "name": "Grassrivers",
+      "x": "45",
+      "y": "66",
+      "image": "Grassrivers_05",
+      "grid": "I5",
+      "description": "Bataklığın su yollarını tekneyle takip edip Watson Bay çevresine bak."
+    },
+    {
+      "id": "port",
+      "name": "Port Gellhorn",
+      "x": "30",
+      "y": "36",
+      "image": "Port_Gellhorn_06",
+      "grid": "E3",
+      "description": "Batı kıyısındaki limandan kuzeye, Grayson yönüne doğru ilerle."
+    },
+    {
+      "id": "hamlet",
+      "name": "Hamlet",
+      "x": "56",
+      "y": "68.5",
+      "image": "overview",
+      "grid": "I6",
+      "description": "Kuzeydeki orman hattı ve Bluegrass çevresinde keşfe çık."
+    },
+    {
+      "id": "grayson",
+      "name": "Grayson",
+      "x": "38",
+      "y": "22",
+      "image": "overview",
+      "grid": "C4",
+      "description": "Demiryolu boyunca ilerle ve güneydeki ormana göz at."
+    },
+    {
+      "id": "ambrosia",
+      "name": "Ambrosia",
+      "x": "55",
+      "y": "36",
+      "image": "Ambrosia_04",
+      "grid": "E6",
+      "description": "Gölün güneybatı kıyısındaki yerleşimi ana yoldan keşfet."
+    }
+  ],
+  "discoveries": [
+    {
+      "type": "secret",
+      "region": "all",
+      "title": "Motoru çalışır bırak",
+      "place": "Araçlar",
+      "image": "Vice_City_24",
+      "description": "İnerken PS5’te üçgene, Xbox’ta Y tuşuna iki kez dokun. Motor ve farlar çalışmaya devam eder.",
+      "id": "entry-0",
+      "caption": "Vice City · Otomobiller"
+    },
+    {
+      "type": "secret",
+      "region": "all",
+      "title": "Karakterin gözünden bak",
+      "place": "Yaya",
+      "image": "Jason_Duval_04",
+      "description": "Dururken L2 veya LT tuşunu basılı tutup sağ çubuğa bas. Bu sabit görüş açısıyla küçük yazıları okuyabilirsin.",
+      "id": "entry-1",
+      "caption": "Jason Duval · Sokakta"
+    },
+    {
+      "type": "secret",
+      "region": "all",
+      "title": "Tekneyi suya geri it",
+      "place": "Tekneler",
+      "image": "Leonida_Keys_05",
+      "description": "Karaya oturan tekneye doğru yürürken sol çubuğu basılı tut. Sıkışmış otomobillerde de deneyebilirsin.",
+      "id": "entry-2",
+      "caption": "Leonida Keys · Tekneler"
+    },
+    {
+      "type": "secret",
+      "region": "all",
+      "title": "Radyoyu hızlıca kapat",
+      "place": "Ses",
+      "image": "Ambrosia_05",
+      "description": "Araçtayken sol yön tuşuna iki kez dokun. Aynı hareket radyoyu tekrar açar.",
+      "id": "entry-3",
+      "caption": "Ambrosia · Araç içi"
+    },
+    {
+      "type": "secret",
+      "region": "all",
+      "title": "Sinyal ve far kısayolları",
+      "place": "Araçlar",
+      "image": "Vice_City_06",
+      "description": "Sinyal için sol veya sağ yön tuşuna bir kez dokun. Far ayarlarını PS5’te daire, Xbox’ta B ile değiştir.",
+      "id": "entry-4",
+      "caption": "Vice City · Gece trafiği"
+    },
+    {
+      "type": "secret",
+      "region": "all",
+      "title": "Araçtan sohbet başlat",
+      "place": "Etkileşim",
+      "image": "Jason_and_Lucia_11",
+      "description": "Yakında biri varken yukarı yön tuşunu basılı tut. Araçtan inmeden konuşma seçeneklerine ulaşabilirsin.",
+      "id": "entry-5",
+      "caption": "Jason ve Lucia · Otomobil"
+    },
+    {
+      "type": "secret",
+      "region": "all",
+      "title": "Mini haritasız yol tarifi",
+      "place": "Navigasyon",
+      "image": "Vice_City_17",
+      "description": "Seçeneklerde dönüş yönlendirmelerini açık bırakıp mini haritayı kapat. Bir hedef seçtiğinde yol tarifi devam eder.",
+      "id": "entry-6",
+      "caption": "Vice City · Yollar"
+    },
+    {
+      "type": "egg",
+      "region": "beach",
+      "title": "Ocean View Hotel",
+      "place": "Ocean Beach",
+      "image": "Vice_City_05",
+      "description": "Sahil boyunca Ocean View tabelasını ara. Cepheyi Vice City’de Tommy Vercetti’nin kaldığı otelle karşılaştır.",
+      "id": "entry-7",
+      "caption": "Vice City · Sahil"
+    },
+    {
+      "type": "egg",
+      "region": "beach",
+      "title": "Dexter’ın apartmanı",
+      "place": "Washington Island",
+      "image": "Vice_City_10",
+      "description": "Kuzeydeki Trinity Apartments avlusuna gir. Sahil cephesi dizinin çekildiği yapıyı çağrıştırıyor. İskeledeki tekneye de bak.",
+      "id": "entry-8",
+      "caption": "Vice City · Kıyı mimarisi"
+    },
+    {
+      "type": "egg",
+      "region": "vice",
+      "title": "Brian’ın yeşil otomobili",
+      "place": "Vespucci Island",
+      "image": "Vice_City_09",
+      "description": "Vice Beach’e uzanan yoldaki villaların garajlarına bak. Yeşil otomobil Hızlı ve Öfkeli’deki Brian’a bir gönderme olarak yorumlanıyor.",
+      "id": "entry-9",
+      "caption": "Vice City · Otomobiller"
+    },
+    {
+      "type": "egg",
+      "region": "keys",
+      "title": "Tenebrae Lux",
+      "place": "Key Lento",
+      "image": "Leonida_Keys_01",
+      "description": "Jason’ın evinde JoySystem konsolunu aç. Listeden Tenebrae Lux’ı seçerek ayrı bir bulmaca oyunu oynayabilirsin.",
+      "id": "entry-10",
+      "caption": "Leonida Keys · Adalar"
+    },
+    {
+      "type": "egg",
+      "region": "keys",
+      "title": "Street Trash III",
+      "place": "Jason’ın evi",
+      "image": "overview",
+      "description": "JoySystem menüsünde Dezombifier’ı ara. Bu zombi oyununun kendi geliştirme sistemi var.",
+      "id": "entry-11",
+      "caption": ""
+    },
+    {
+      "type": "egg",
+      "region": "keys",
+      "title": "Papağanın ipucu",
+      "place": "Three Sheets Liquor",
+      "image": "Leonida_Keys_03",
+      "description": "Dükkânın arkasındaki papağanla konuş. Ardından jeneratörün yanındaki havalandırmayı incele.",
+      "id": "entry-12",
+      "caption": "Leonida Keys · Dükkânlar"
+    },
+    {
+      "type": "egg",
+      "region": "keys",
+      "title": "Sahil evindeki gizli oda",
+      "place": "South Key Lento",
+      "image": "Leonida_Keys_06",
+      "description": "Okyanusa bakan yüksek evin altındaki garajı incele. Oda düzeni Dexter dizisini anımsatıyor.",
+      "id": "entry-13",
+      "caption": "Leonida Keys · Kıyı"
+    },
+    {
+      "type": "egg",
+      "region": "hamlet",
+      "title": "Kulenin tepesindeki yuva",
+      "place": "Bluegrass",
+      "image": "overview",
+      "description": "Hamlet’in kuzeyinde çitle çevrili kırmızı beyaz kuleyi bul. Üst platformdaki yuvadan bir yumurta atınca kısa bir sahne başlıyor.",
+      "id": "entry-14",
+      "caption": ""
+    },
+    {
+      "type": "egg",
+      "region": "hamlet",
+      "title": "İnsan biçimli ağaç",
+      "place": "Hamlet ormanı",
+      "image": "overview",
+      "description": "Çiçeklerle çevrili, insan siluetine benzeyen ağacı ara. Yakınında bekleyip sporları izle.",
+      "id": "entry-15",
+      "caption": ""
+    },
+    {
+      "type": "egg",
+      "region": "grayson",
+      "title": "Dom’un garajı",
+      "place": "Tren istasyonu",
+      "image": "overview",
+      "description": "Tren hattının yanındaki evin arka sundurmasına bak. Paslı otomobil Dom’un Charger’ına benziyor.",
+      "id": "entry-16",
+      "caption": ""
+    },
+    {
+      "type": "egg",
+      "region": "grayson",
+      "title": "Hayvan mezarlığı",
+      "place": "SR-73 çevresi",
+      "image": "overview",
+      "description": "Kasabanın güneyinde ormana gir. Küçük mezar taşları Stephen King’in Hayvan Mezarlığı eserine benzetiliyor.",
+      "id": "entry-17",
+      "caption": ""
+    },
+    {
+      "id": "rest",
+      "type": "secret",
+      "region": "all",
+      "title": "Manzaraya karşı mola",
+      "place": "Yaya",
+      "description": "Bir banka, korkuluğa veya park etmiş araca yaklaş. Oturmak ya da yaslanmak için PS5’te daireyi, Xbox’ta B’yi basılı tut.",
+      "image": "Vice_City_02",
+      "source": "https://vicecode.net/gta-6-hidden-controls",
+      "caption": "Vice City · Manzara"
+    },
+    {
+      "id": "drivers",
+      "type": "secret",
+      "region": "all",
+      "title": "Trafikte sesini duyur",
+      "place": "Direksiyon başında",
+      "description": "Diğer sürücülere seslenmek için sağ analog çubuğa bir kez bas (PS5 R3, Xbox RS).",
+      "image": "Jason_Duval_02",
+      "source": "https://vicecode.net/gta-6-hidden-controls",
+      "caption": "Jason Duval · Direksiyon başında"
+    },
+    {
+      "id": "low",
+      "type": "secret",
+      "region": "all",
+      "title": "Koltukta eğil",
+      "place": "Araç içi",
+      "description": "Araçtayken PS5’te daireyi veya Xbox’ta B’yi basılı tut. Tuşu bırakınca tekrar doğrulabilirsin.",
+      "image": "Jason_and_Lucia_06",
+      "source": "https://vicecode.net/gta-6-hidden-controls",
+      "caption": "Jason ve Lucia · Araç içi"
+    },
+    {
+      "id": "push",
+      "type": "secret",
+      "region": "all",
+      "title": "Yolda kalan aracı it",
+      "place": "Yaya",
+      "description": "Sıkışan aracın yanına geç ve sol analog çubuğa bas (PS5 L3, Xbox LS).",
+      "image": "Jason_Duval_18",
+      "source": "https://vicecode.net/gta-6-hidden-controls",
+      "caption": "Jason Duval · Otomobil"
+    },
+    {
+      "id": "roof",
+      "type": "secret",
+      "region": "all",
+      "title": "Tavanı aç, camları indir",
+      "place": "Araç menüsü",
+      "description": "Yön tuşlarından solu basılı tut. Menüden camları, dörtlüleri ve destekleyen modellerde açılır tavanı yönetebilirsin.",
+      "image": "Jason_and_Lucia_20",
+      "source": "https://vicecode.net/gta-6-hidden-controls",
+      "caption": "Jason ve Lucia · Üstü açık araç"
+    },
+    {
+      "id": "music",
+      "type": "secret",
+      "region": "all",
+      "title": "Sokakta müzik dinle",
+      "place": "Zeke’s Gadgets",
+      "description": "Zeke’s Gadgets mağazasından kulaklık al. Yürürken L1 veya LB ile eşya çarkını açıp kulaklığı seç.",
+      "image": "Vice_City_13",
+      "source": "https://vicecode.net/gta-6-hidden-controls",
+      "caption": "Vice City · Müzik"
+    },
+    {
+      "id": "golf",
+      "type": "egg",
+      "region": "port",
+      "title": "Dinozorların arasında mini golf",
+      "place": "Kelly County",
+      "description": "Yol kenarında terk edilmiş dinozor temalı sahayı ara. Golf antrenman alanı hâlâ burada.",
+      "image": "Port_Gellhorn_06",
+      "source": "https://gta6.university/db/easter-eggs/abandoned-dinosaur-mini-golf/",
+      "caption": "Port Gellhorn · Bölge görünümü"
+    },
+    {
+      "id": "dexboat",
+      "type": "egg",
+      "region": "beach",
+      "title": "Dexter’ın teknesi",
+      "place": "Washington Island",
+      "description": "Trinity Apartments’ın arkasına dolaş. İskeleye bağlı teknelerin isimlerini kontrol et.",
+      "image": "Vice_City_15",
+      "source": "https://viceliveshere.com/guides/easter-eggs",
+      "caption": "Vice City · Marina"
+    },
+    {
+      "id": "flush",
+      "type": "egg",
+      "region": "vice",
+      "title": "No Flushers afişi",
+      "place": "Frank’s Waffles",
+      "description": "Tuvaletlerdeki No Flushers afişini telefonla tara. Ardından Frank’s Waffles’a uğra.",
+      "image": "Vice_City_03",
+      "source": "https://viceliveshere.com/guides/easter-eggs",
+      "caption": "Vice City · Şehir merkezi"
+    },
+    {
+      "id": "clown",
+      "type": "egg",
+      "region": "beach",
+      "title": "Asansördeki palyaço",
+      "place": "Haymarket",
+      "description": "Batıdaki otel lobilerinde balonları ara. Balonlu lobide asansörü çağırıp kapıların açılmasını bekle.",
+      "image": "Vice_City_08",
+      "source": "https://viceliveshere.com/guides/easter-eggs",
+      "caption": "Vice City · Gece manzarası"
+    },
+    {
+      "id": "marbelle",
+      "type": "egg",
+      "region": "vice",
+      "title": "Silent Hill’in izinde",
+      "place": "Marbelle Hotel",
+      "description": "Crosstown’ın güneyinde Marbelle Hotel’i bul. Otelin atmosferini Silent Hill’deki mekânlarla karşılaştır.",
+      "image": "Vice_City_11",
+      "source": "https://gta6.university/guides/gta-6-easter-eggs/",
+      "caption": "Vice City · Gün batımı"
+    },
+    {
+      "id": "tommy",
+      "type": "egg",
+      "region": "keys",
+      "title": "Tommy Vercetti’nin şifresi",
+      "place": "Key Lento",
+      "description": "Badger R&D radyo kulesinden başla. On iki LPL trafo merkezini birbirine bağlayan bulmacanın izini sür.",
+      "image": "Leonida_Keys_02",
+      "source": "https://www.pushsquare.com/guides/gta-6-vice-city-easter-egg-walkthrough",
+      "caption": "Leonida Keys · Yerleşim"
+    }
+  ]
+}

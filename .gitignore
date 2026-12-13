@@ -1,0 +1,5 @@
+.DS_Store
+*.lock
+data/.rehber-*
+*.zip
+.env
